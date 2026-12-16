@@ -1,0 +1,30 @@
+/* TeX Gyre Termes 2.004 — GUST Font License (see GUST-FONT-LICENSE.txt)
+   Font files are the unmodified OpenType files from CTAN (fonts/tex-gyre/opentype). */
+@font-face {
+  font-family: "TeX Gyre Termes";
+  src: url("./texgyretermes-regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TeX Gyre Termes";
+  src: url("./texgyretermes-bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TeX Gyre Termes";
+  src: url("./texgyretermes-italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "TeX Gyre Termes";
+  src: url("./texgyretermes-bolditalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
